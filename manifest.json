@@ -1,13 +1,13 @@
 {
-  "name": "Bugatti Divo Archive",
+  "name": "Bugatti Divo · Built for Corners",
   "short_name": "Divo",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0c",
-  "theme_color": "#0a0a0c",
+  "background_color": "#0D1014",
+  "theme_color": "#0D1014",
   "icons": [
     {
-      "src": "img/hero-launch.webp",
+      "src": "assets/hero-launch.webp",
       "sizes": "any",
       "type": "image/webp"
     }

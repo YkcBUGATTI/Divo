@@ -1,0 +1,93 @@
+/* ==========================================================================
+   Bugatti Divo · Official Dual-Polarity Design Tokens (V2)
+   95% Monochrome Cinema (#07090C / #FFFFFF) · 5% Silk Divo Blue (#38B8D0)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'BUGATTI Display';
+  src: url('../fonts/bugatti-display-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Mono';
+  src: url('../fonts/bugatti-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Dark Polarity · Obsidian Concrete */
+  --bg-dark: #07090C;
+  --bg-dark-elev: #0D1016;
+  --ink-light: #FFFFFF;
+  --ink-light-dim: rgba(255, 255, 255, 0.68);
+  --ink-light-muted: rgba(255, 255, 255, 0.44);
+  --line-dark: rgba(255, 255, 255, 0.13);
+
+  /* Light Polarity · Pure Molsheim Gallery */
+  --bg-light: #FFFFFF;
+  --bg-light-soft: #F4F5F6;
+  --ink-dark: #0B0D11;
+  --ink-dark-dim: rgba(11, 13, 17, 0.68);
+  --ink-dark-muted: rgba(11, 13, 17, 0.46);
+  --line-light: rgba(11, 13, 17, 0.12);
+
+  /* Restrained Silk Accents */
+  --divo-blue: #38B8D0;
+  --divo-blue-deep: #007E99;
+  --crimson: #D92638;
+
+  /* Active Defaults (Dark Polarity) */
+  --bg: var(--bg-dark);
+  --bg-elev: var(--bg-dark-elev);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --accent: var(--divo-blue);
+
+  /* Typography */
+  --font-display: 'BUGATTI Display', 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-body: 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'BUGATTI Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1320px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --header-h: 72px;
+  --section-pad: clamp(88px, 12vh, 160px);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="light"] {
+  --bg: var(--bg-light);
+  --bg-elev: var(--bg-light-soft);
+  --ink: var(--ink-dark);
+  --ink-dim: var(--ink-dark-dim);
+  --ink-muted: var(--ink-dark-muted);
+  --line: var(--line-light);
+  --accent: var(--divo-blue-deep);
+}
